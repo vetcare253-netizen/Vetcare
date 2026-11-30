@@ -65,14 +65,14 @@
 
 
 .contenedor-imagenes {
-    display: flex;
-    flex-direction: column;
-    gap: 20px;
+    display: grid;
+    grid-template-columns: repeat(2, 100px); 
+    gap: 300px;                              
+    justify-content: center;                 
 }
 
-
 .imagen {
-    width: 100%;
+    width: 300px;
     height: 250px;
     background-color: #e0e0e0;
     display: flex;
@@ -81,6 +81,7 @@
     font-size: 24px;
     color: #666;
     border-radius: 8px;
+    margin-left: -100px;
 }
 
 h3{
