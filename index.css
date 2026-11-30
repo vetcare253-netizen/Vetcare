@@ -171,6 +171,12 @@ header h3 {
     justify-content: center;
 }
 
+.imagen2 {
+    width: 200px;
+    height: 200px;
+    border-radius: 10px;
+}
+
 .imagen {
     width: 150px;
     height: 150px;
