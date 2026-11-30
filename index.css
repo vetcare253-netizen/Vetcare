@@ -106,7 +106,7 @@ header h3 {
 .izq { left: 10px; }
 .der { right: 10px; }
 
-/* --- Zona principal (barra lateral fija + sección derecha con scroll) --- */
+
 .principal {
     display: flex;
     height: 450px;
@@ -172,10 +172,16 @@ header h3 {
 }
 
 .imagen2 {
-    width: 200px;
-    height: 200px;
-    border-radius: 10px;
-}
+    width: 100%;
+    max-width: 750px;
+    margin: 45px auto 15px auto; 
+    border-radius: 15px; 
+    overflow: hidden;}
+
+.imagen2 img {
+    width: 100%;
+    height: auto; 
+    display: block;}
 
 .imagen {
     width: 150px;
@@ -231,8 +237,18 @@ header h3 {
 
 .footer-abajo {
     background-color: #11223a;
-    color: #ffffff;
+    color: #ffcc00;
     text-align: center;
     padding: 12px;
     font-size: 13px;
+    margin-top: 20px;
+}
+
+h5{
+    background-color: #223a5e;
+    color: #ffffff;
+    text-align: center;
+    font-size: 24px;
+    height: 80px;
+    width: 100%;
 }
