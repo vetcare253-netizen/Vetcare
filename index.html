@@ -1,32 +1,59 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="index.css">
-    <title>Vetcare</title>
+    <title>VetCare</title>
 </head>
 <body>
 
     <header>
-        
         <h3>VetCare</h3>
     </header>
-    <header class="header1" >
-        
-   <img class="logovet" src="logo-vetcare.png" alt="Logo VetCare">
+
+    <header class="header1">
+        <img class="logovet" src="logo-vetcare.png" alt="Logo VetCare">
         <div class="buscador">
             <input type="text" placeholder="buscar" class="inputbuscador">
-            <button type="submit" class="botonbuscador"></button>
+            <button type="submit" class="botonbuscador">Buscar</button>
         </div>
-
-        
-
     </header>
-     
 
-<div class="principal">
-       
+    <header class="header2">
+        <div class="banner-w3">
+            <input type="radio" name="foto" id="f1" checked style="display: none;">
+            <input type="radio" name="foto" id="f2" style="display: none;">
+            <input type="radio" name="foto" id="f3" style="display: none;">
+            <input type="radio" name="foto" id="f4" style="display: none;">
+
+            <div class="slide s1">
+                <img src="baner1.jpeg" alt="Promoción 1">
+                <label for="f4" class="flecha izq">&#10094;</label>
+                <label for="f2" class="flecha der">&#10095;</label>
+            </div>
+
+            <div class="slide s2">
+                <img src="baner2.jpeg" alt="Promoción 2">
+                <label for="f1" class="flecha izq">&#10094;</label>
+                <label for="f3" class="flecha der">&#10095;</label>
+            </div>
+
+            <div class="slide s3">
+                <img src="baner3.jpeg" alt="Promoción 3">
+                <label for="f2" class="flecha izq">&#10094;</label>
+                <label for="f4" class="flecha der">&#10095;</label>
+            </div>
+
+            <div class="slide s4">
+                <img src="baner4.jpeg" alt="Promoción 4">
+                <label for="f3" class="flecha izq">&#10094;</label>
+                <label for="f1" class="flecha der">&#10095;</label>
+            </div>
+        </div>
+    </header>
+
+    <div class="principal">
         <aside class="izquierda">
             <div class="logo">
                 <h2>VetCare</h2>
@@ -38,37 +65,60 @@
             </nav>
         </aside>
 
-    <main class="derecha">
+        <main class="derecha">
             <section class="contenido">
-                <h1>Vetcare 2</h1>
+                <h1>VetCare</h1>
                 <p>Bienvenido</p>
-                
-              <div class="contenedor-imagenes">
-    <div class="imagen">
-        <img src="perrofondo.jpe" alt="Perro">
-    </div>
-    <div class="imagen">
-        <img src="gatofondo.avif" alt="Gato">
-    </div>
-    <div class="imagen">
-        <img src="lorofondo.jpe" alt="Vacunación">
-    </div>
-    <div class="imagen">
-        <img src="hamsterfondo.avif" alt="Peluquería canina">
-    </div>
-    <div class="imagen">
-        <img src="conejofondo.avif" alt="Citas médicas">
-    </div>
-    <div class="imagen">
-        <img src="./img/productos.jpg" alt="Productos">
-    </div>
-</div>
+
+                <div class="contenedor-imagenes">
+                    <div class="imagen">
+                        <img src="perrofondo.jpe" alt="Perro">
+                    </div>
+                    <div class="imagen">
+                        <img src="gatofondo.avif" alt="Gato">
+                    </div>
+                    <div class="imagen">
+                        <img src="lorofondo.jpe" alt="Vacunación">
+                    </div>
+                    <div class="imagen">
+                        <img src="hamsterfondo.avif" alt="Peluquería canina">
+                    </div>
+                    <div class="imagen">
+                        <img src="conejofondo.avif" alt="Citas médicas">
+                    </div>
+                    <div class="imagen">
+                        <img src="./img/productos.jpg" alt="Productos">
+                    </div>
+                </div>
             </section>
         </main>
     </div>
 
-    <footer>
+    <footer class="footer-simple">
+        <div class="footer-caja">
+            <h3>VetCare</h3>
+            <p>Cuidado y citas para tu mascota.</p>
+        </div>
 
+        <div class="footer-caja">
+            <h3>Secciones</h3>
+            <a href="#inicio">Inicio</a>
+            <a href="#servicios">Servicios</a>
+            <a href="#citas">Citas</a>
+            <a href="#contacto">Contacto</a>
+        </div>
+
+        <div class="footer-caja">
+            <h3>Contacto</h3>
+            <p>Tel: +57 300 123 4567</p>
+            <p>Correo: contacto@vetcare.com</p>
+            <p>Soacha / Bogotá</p>
+        </div>
     </footer>
+
+    <div class="footer-abajo">
+        <p>© 2026 VetCare - Todos los derechos reservados</p>
+    </div>
+
 </body>
 </html>
