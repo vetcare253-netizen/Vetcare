@@ -5,107 +5,37 @@
     font-family: sans-serif;
 }
 
-.principal {
-    display: flex;
-    height: 100vh;
-    width: 100vw;
-    overflow: hidden; 
-}
-
-.izquierda {
-    width: 280px; 
-    background-color: #f4f4f4;
-    border-right: 1px solid #ddd;
-    display: flex;
-    flex-direction: column;
-    padding: 20px;
-}
-
-.logo {
-    margin-bottom: 30px;
-    color: #223a5e;
-}
-
-.menubotones {
-    display: flex;
-    flex-direction: column;
-    gap: 10px; 
-}
-
-.bon {
-    text-decoration: none;
-    color: #333;
-    padding: 12px 15px;
-    border-radius: 5px;
-    transition: background 0.2s;
-}
-
-.bon:hover {
-    background-color: #e2e2e2;
-}
-
-
-.derecha {
-    flex: 1; 
-    height: 100%;
-    overflow-y: auto; 
+body {
     background-color: #ffffff;
-    padding: 40px;
+    color: #333;
 }
 
-.contenido h1 {
-    color: #223a5e;
-    margin-bottom: 10px;
-}
-
-.contenido p {
-    color: #666;
-    margin-bottom: 20px;
-}
-
-
-.contenedor-imagenes {
-    display: grid;
-    grid-template-columns: repeat(3, 100px); 
-    gap: 90px;                              
-    justify-content: center;                 
-}
-
-.imagen {
-    
-    width: 150px;
-    height: 150px;
-    background-color: #e0e0e0;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    font-size: 24px;
-    color: #666;
-    border-radius: 99px;
-    margin-left: -40px;
-}
-
-h3{
+header h3 {
     background-color: #223a5e;
     color: #ffffff;
     text-align: center;
+    padding: 8px 16px;
 }
 
-.logo2{
-    width: 100px;
-    height: 100px;
-    background-color: #223a5e;
-
+.header1 {
+    background-color: #355982;
+    min-height: 90px;
+    padding: 10px 25px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between; /* Uno a la izquierda y otro a la derecha */
+    gap: 20px;
 }
 
 .buscador {
-    margin-left: 800px;
+    display: flex;
+    align-items: center;
     background-color: #f8f9fa;
     border: 1px solid #ced4da;
     border-radius: 20px;
-    padding: 10px 15px;
-    max-width: 400px;
-
+    padding: 8px 15px;
+    width: 100%;
+    max-width: 360px;
 }
 
 .inputbuscador {
@@ -117,20 +47,102 @@ h3{
     color: #333;
 }
 
-
 .botonbuscador {
-    background: transparent;
+    background-color: #223a5e;
+    color: #ffffff;
     border: none;
+    border-radius: 14px;
     cursor: pointer;
-    font-size: 16px;
-    padding-left: 10px;
-}
-.header1{
-    background-color: #355982;
-    height: 100PX;
+    font-size: 13px;
+    padding: 6px 12px;
+    margin-left: 8px;
 }
 
-h1{
+.principal {
+    display: flex;
+    min-height: calc(100vh - 120px);
+}
+
+.izquierda {
+    width: 260px;
+    flex-shrink: 0;
+    background-color: #f4f4f4;
+    border-right: 1px solid #ddd;
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+}
+
+.logo {
+    margin-bottom: 25px;
+    color: #223a5e;
+}
+
+.menubotones {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.bon {
+    text-decoration: none;
+    color: #333;
+    padding: 12px 15px;
+    border-radius: 6px;
+    transition: background 0.2s;
+}
+
+.bon:hover {
+    background-color: #e2e2e2;
+}
+
+.derecha {
+    flex: 1;
+    background-color: #ffffff;
+    padding: 40px;
+}
+
+.contenido h1 {
+    color: #223a5e;
     text-align: center;
+    margin-bottom: 10px;
 }
 
+.contenido p {
+    color: #666;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.contenedor-imagenes {
+    display: grid;
+    grid-template-columns: repeat(3, 150px);
+    gap: 40px 60px;
+    justify-content: center;
+}
+
+.imagen {
+    width: 150px;
+    height: 150px;
+    background-color: #e0e0e0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    overflow: hidden; /* Recorta lo que sobresalga del círculo */
+}
+
+.imagen img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Llena el círculo sin aplastar ni estirar la foto */
+    display: block;
+}
+
+.logovet {
+    width: 78px;
+    height: 78px;
+    object-fit: cover;
+    border-radius: 50%;
+    flex-shrink: 0;
+}
