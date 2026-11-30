@@ -66,7 +66,7 @@ header h3 {
     margin-left: 8px;
 }
 
-/* --- Carrusel --- */
+
 .banner-w3 {
     position: relative;
     width: 100%;
@@ -245,6 +245,15 @@ header h3 {
 }
 
 h5{
+    background-color: #223a5e;
+    color: #ffffff;
+    text-align: center;
+    font-size: 24px;
+    height: 80px;
+    width: 100%;
+}
+
+.h7{
     background-color: #223a5e;
     color: #ffffff;
     text-align: center;
