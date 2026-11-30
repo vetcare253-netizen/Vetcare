@@ -66,22 +66,23 @@
 
 .contenedor-imagenes {
     display: grid;
-    grid-template-columns: repeat(2, 100px); 
-    gap: 300px;                              
+    grid-template-columns: repeat(3, 100px); 
+    gap: 90px;                              
     justify-content: center;                 
 }
 
 .imagen {
-    width: 300px;
-    height: 250px;
+    
+    width: 150px;
+    height: 150px;
     background-color: #e0e0e0;
     display: flex;
     align-items: center;
     justify-content: center;
     font-size: 24px;
     color: #666;
-    border-radius: 8px;
-    margin-left: -100px;
+    border-radius: 99px;
+    margin-left: -40px;
 }
 
 h3{
@@ -128,3 +129,8 @@ h3{
     background-color: #355982;
     height: 100PX;
 }
+
+h1{
+    text-align: center;
+}
+
