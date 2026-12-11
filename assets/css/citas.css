@@ -1,0 +1,195 @@
+@import url("tema.css");
+
+/* Estilos generales */
+
+body {
+    margin: 0;
+    background-color: #ffffff;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Barra superior */
+
+.barra-superior {
+    background-color: var(--azul);
+    font-size: 13px;
+}
+
+/* Encabezado */
+
+.encabezado {
+    background-color: var(--azul-claro);
+}
+
+/* Logo */
+
+.logovet {
+    width: 65px;
+    height: 65px;
+    object-fit: contain;
+    border-radius: 50%;
+    background-color: white;
+}
+
+/* Buscador */
+
+.buscador {
+    background-color: white;
+    border-radius: 30px;
+    padding: 4px;
+    width: 280px;
+}
+
+.buscador input {
+    font-size: 13px;
+    min-width: 0;
+}
+
+.buscador button {
+    font-size: 12px;
+    padding: 6px 15px;
+}
+
+/* Menú lateral */
+
+.menu-lateral {
+    background-color: #f4f4f4;
+    border-right: 1px solid #dddddd;
+    min-height: 85vh;
+}
+
+.menu-lateral .nav-link {
+    color: #222222;
+    font-size: 14px;
+    border-radius: 5px;
+    padding: 12px;
+    transition: 0.3s;
+}
+
+.menu-lateral .nav-link:hover {
+    background-color: var(--azul-claro);
+    color: white;
+}
+
+.menu-lateral .nav-link.activo {
+    background-color: var(--azul);
+    color: white;
+}
+
+/* Título principal */
+
+.titulo {
+    background-color: var(--azul);
+    font-size: 20px;
+}
+
+/* Color de texto */
+
+.text-vetcare {
+    color: var(--azul);
+}
+
+/* Tarjeta del formulario */
+
+.tarjeta-cita {
+    max-width: 950px;
+    border-radius: 10px;
+    border: 1px solid #dddddd;
+}
+
+/* Campos del formulario */
+
+.form-label {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--azul);
+}
+
+.form-control,
+.form-select {
+    min-height: 42px;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: #269e98;
+    box-shadow: 0 0 0 3px rgba(38, 158, 152, 0.15);
+}
+
+textarea {
+    resize: vertical;
+}
+
+/* Botones personalizados */
+
+.btn-vetcare {
+    background-color: var(--azul);
+    border: 1px solid var(--azul);
+    color: white;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.btn-vetcare:hover,
+.btn-vetcare:focus-visible {
+    background-color: #269e98;
+    border-color: #269e98;
+    color: white;
+}
+
+/* Pie de página */
+
+footer {
+    font-size: 13px;
+}
+
+/* Diseño adaptable a celulares */
+
+@media (max-width: 767px) {
+
+    .menu-lateral {
+        min-height: auto;
+        border-right: none;
+        border-bottom: 1px solid #dddddd;
+    }
+
+    .buscador {
+        width: 200px;
+    }
+
+    .logovet {
+        width: 50px;
+        height: 50px;
+    }
+
+    .titulo {
+        font-size: 18px;
+    }
+
+    .tarjeta-cita .card-body {
+        padding: 20px !important;
+    }
+}
+
+/* Tarjetas de servicios */
+.servicio-card { border-radius: 12px; border-color: #dce4eb; }
+.servicio-icono { width: 52px; height: 52px; display: grid; place-items: center; border-radius: 12px; background: #e4f3f2; color: #147c77; font-size: 26px; font-weight: bold; }
+
+body{background:var(--fondo);color:var(--texto);font-family:system-ui,-apple-system,"Segoe UI",sans-serif}
+.barra-superior{background:var(--azul-oscuro)}
+.encabezado{background:linear-gradient(105deg,var(--azul),var(--azul-claro))}
+.encabezado .navbar{max-width:1440px;margin:auto;gap:12px}
+.menu-lateral{background:white;border-color:var(--borde)}
+.menu-lateral .nav-link{border-radius:10px}
+.menu-lateral .nav-link.activo{background:#e4f1ff;color:var(--azul-oscuro);font-weight:700}
+.titulo{background:linear-gradient(110deg,var(--azul),var(--azul-claro));border-radius:14px;letter-spacing:.02em}
+.text-vetcare,.form-label{color:var(--azul-oscuro)}
+.tarjeta-cita,.servicio-card{border-radius:18px;border-color:var(--borde);box-shadow:var(--sombra)!important}
+.servicio-icono{background:#e1f4ff;color:#0866d9}
+.btn-vetcare{--bs-btn-color:#fff;--bs-btn-bg:#0866d9;--bs-btn-border-color:#0866d9;--bs-btn-hover-color:#fff;--bs-btn-hover-bg:#104b91;--bs-btn-hover-border-color:#104b91;--bs-btn-active-color:#fff;--bs-btn-active-bg:#104b91;--bs-btn-active-border-color:#104b91;border-radius:10px}
+.btn-vetcare:hover,.btn-vetcare:focus-visible{background:var(--azul-oscuro);border-color:var(--azul-oscuro)}
+.form-control,.form-select{border-color:#c9dced;border-radius:9px}
+main.col-md-10{min-width:0}
+@media(max-width:767px){.encabezado .navbar{flex-wrap:wrap}.encabezado .buscador{width:min(100%,280px)}}

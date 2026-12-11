@@ -6,18 +6,21 @@
     <link rel="stylesheet" href="assets/css/index.css">
     <title>VetCare</title>
 </head>
-<body>
+<body class="inicio-vetcare">
 
     <header>
-        <h3>LLAMANOS AHORA MISMO 345 6785676</h3>
+        <h3>LLÁMANOS: 345 6785676</h3>
     </header>
 
     <header class="header1">
-        <img class="logovet" src="assets/img/logo-vetcare.png" alt="Logo VetCare">
-        <div class="buscador">
-            <input type="text" placeholder="buscar" class="inputbuscador">
+        <a class="marca" href="index.html">
+            <img class="logovet" src="assets/img/logo-vetcare.png" alt="">
+            <span><strong>VetCare</strong><small>Bienestar animal</small></span>
+        </a>
+        <form class="buscador" role="search" data-vetcare-buscar>
+            <input type="text" placeholder="¿Qué estás buscando?" class="inputbuscador" aria-label="Buscar en VetCare" required>
             <button type="submit" class="botonbuscador">Buscar</button>
-        </div>
+        </form>
     </header>
 
     <header class="header2">
@@ -28,7 +31,7 @@
             <input type="radio" name="foto" id="f4" style="display: none;">
 
             <div class="slide s1">
-                <img src="assets/img/baner1.jpeg" alt="Promoción 1">
+                <a href="pages/citas.html" aria-label="Agendar cita veterinaria"><img src="assets/img/baner1.jpeg" alt="Promoción 1"></a>
                 <label for="f4" class="flecha izq">&#10094;</label>
                 <label for="f2" class="flecha der">&#10095;</label>
             </div>
@@ -59,7 +62,9 @@
                 <h2>VetCare</h2>
             </div>
             <nav class="menubotones">
-                <a href="index.html" class="bon">Inicio</a>
+                <a href="index.html" class="bon actual" aria-current="page">Inicio</a>
+                <a href="pages/servicios.html" class="bon">Servicios</a>
+                <a href="pages/citas.html" class="bon">Agendar citas</a>
                 <a href="pages/registrar.html" class="bon">Registrarse</a>
                 <a href="pages/login.html" class="bon">Iniciar sesión</a>
             </nav>
@@ -67,9 +72,21 @@
 
         <main class="derecha">
             <section class="contenido">
+                <div class="bienvenida">
+                    <div>
+                        <span class="eyebrow">BIENVENIDO A VETCARE</span>
+                        <h1>Su bienestar, nuestra prioridad.</h1>
+                        <p>Encuentra servicios veterinarios y productos para cuidar a quienes más quieres.</p>
+                        <div class="acciones">
+                            <a class="accion primaria" href="pages/citas.html">Agendar cita</a>
+                            <a class="accion secundaria" href="pages/servicios.html">Ver servicios</a>
+                        </div>
+                    </div>
+                    <img src="assets/img/perrofondo.jpe" alt="Perro" class="bienvenida-foto">
+                </div>
 
-        <div class="cuadro">
-    <h4>PRODUCTOS</h4>
+        <div class="cuadro bloque" id="productos">
+    <h2>Productos para tu mascota</h2>
     <p>Nuestros productos de alta calidad para el bienestar de tus mascotas.</p>
 
     <div class="contenedor-productos">
@@ -97,9 +114,7 @@
                     <img src="assets/img/fondoimagen2.jpe" alt="Perro">
                 </div>
 
-                <div>
-                    <h5>MASCOTAS</h5>
-                </div>
+                <section class="bloque"><h2 id="mascotas">Nuestras mascotas</h2><p>Un espacio para cada compañero de vida.</p>
 
                 <div class="contenedor-imagenes">
                     <div class="imagen">
@@ -109,21 +124,19 @@
                         <img src="assets/img/gatofondo.avif" alt="Gato">
                     </div>
                     <div class="imagen">
-                        <img src="assets/img/lorofondo.jpe" alt="Vacunación">
+                        <img src="assets/img/lorofondo.jpe" alt="Loro">
                     </div>
                     <div class="imagen">
-                        <img src="assets/img/hamsterfondo.avif" alt="Peluquería canina">
+                        <img src="assets/img/hamsterfondo.avif" alt="Hámster">
                     </div>
                     <div class="imagen">
-                        <img src="assets/img/conejofondo.avif" alt="Citas médicas">
-                    </div>
-                    <div class="imagen">
-                        <img src="assets/img/producto1.webp" alt="Productos">
+                        <img src="assets/img/conejofondo.avif" alt="Conejo">
                     </div>
                 </div>
+                </section>
 
-                <div class="cuadro">
-        <h4>NUESTROS CLIENTES</h4>
+                <div class="cuadro bloque">
+        <h2 id="clientes">Nuestros clientes</h2>
         <p>Testimonios de nuestros clientes satisfechos.</p>
 
             <div class="contenedor-clientes">
@@ -151,13 +164,13 @@
 
         <div class="footer-caja">
             <h3>Secciones</h3>
-            <a href="#inicio">Inicio</a>
-            <a href="#servicios">Servicios</a>
-            <a href="#citas">Citas</a>
+            <a href="index.html">Inicio</a>
+            <a href="pages/servicios.html">Servicios</a>
+            <a href="pages/citas.html">Citas</a>
             <a href="#contacto">Contacto</a>
         </div>
 
-        <div class="footer-caja">
+        <div class="footer-caja" id="contacto">
             <h3>Contacto</h3>
             <p>Tel: +57 300 123 4567</p>
             <p>Correo: contacto@vetcare.com</p>
@@ -169,5 +182,6 @@
         <p>© 2026 VetCare - Todos los derechos reservados</p>
     </div>
 
+    <script src="assets/js/buscador.js"></script>
 </body>
 </html>

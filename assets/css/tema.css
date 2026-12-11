@@ -1,0 +1,3 @@
+/* Paleta compartida de VetCare */
+:root{--azul:#0866d9;--azul-claro:#087fb9;--azul-oscuro:#104b91;--turquesa:#07998f;--fondo:#f1f7fd;--texto:#173653;--borde:#dce8f3;--sombra:0 5px 22px rgba(20,75,145,.07)}
+*:focus-visible{outline:3px solid #00a99e;outline-offset:3px}
